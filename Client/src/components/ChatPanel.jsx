@@ -107,7 +107,7 @@ const ChatPanel = () => {
   };
 
   return (
-    <div className="flex flex-col h-[700px] xl:h-[calc(100vh-320px)] bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 rounded-3xl overflow-hidden shadow-xl shadow-brand-500/5">
+    <div className="flex flex-col h-[700px] xl:h-[calc(125vh-320px)] bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 rounded-3xl overflow-hidden shadow-xl shadow-brand-500/5">
       {/* Chat Header - Fixed */}
       <div className="px-6 py-4 border-b border-slate-100 dark:border-zinc-800 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md flex items-center justify-between shrink-0 z-10">
         <div className="flex items-center gap-3">
