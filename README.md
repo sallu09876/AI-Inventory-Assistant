@@ -51,7 +51,7 @@ A professional MERN stack application designed to manage inventory with AI-drive
    PORT=5000
    MONGO_URI=your_mongodb_connection_string
    OPENAI_API_KEY=your_openai_api_key
-   OPENAI_MODEL=gpt-4o-mini
+   OPENAI_MODEL=gpt-5.4-mini
    CLIENT_URL=http://localhost:5173
    NODE_ENV=development
    ```
